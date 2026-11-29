@@ -150,6 +150,6 @@ go test ./... -v
 
 ---
 
-## Penafian (*Disclaimer*)
+## Disclaimer
 
 Sesuai namanya, **Not Financial Advice** adalah perangkat lunak pencatatan dan visualisasi keuangan pribadi. Seluruh skor, indikator, dan rekomendasi di dalam aplikasi dihitung secara matematis dari data yang Anda catat sendiri dan bersifat edukatif, bukan nasihat keuangan, pajak, maupun investasi berlisensi.

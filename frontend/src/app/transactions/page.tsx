@@ -84,6 +84,12 @@ export default function TransactionsPage() {
 
   useEffect(() => {
     loadMeta();
+    if (typeof window !== "undefined") {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get("search");
+      if (q) setSearch(q);
+      if (params.get("new") === "1") setModalOpen(true);
+    }
   }, [loadMeta]);
 
   useEffect(() => {

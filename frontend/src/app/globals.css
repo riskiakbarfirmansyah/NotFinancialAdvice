@@ -39,6 +39,11 @@
     background-image: radial-gradient(ellipse 80% 45% at 50% -10%, rgba(29, 123, 246, 0.16), transparent 70%);
   }
 
+  /* Anchor targets on the landing page land below the sticky pill navbar instead of under it. */
+  [id^="act-"] {
+    scroll-margin-top: 6rem;
+  }
+
   :focus-visible {
     @apply outline-none ring-2 ring-blue-500 ring-offset-2 ring-offset-white dark:ring-offset-slate-900;
   }

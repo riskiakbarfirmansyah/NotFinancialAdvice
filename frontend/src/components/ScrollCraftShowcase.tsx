@@ -6,8 +6,8 @@ import { useRouter } from "next/navigation";
 import { apiFetch } from "@/lib/api";
 import { formatIDR } from "@/lib/format";
 import { useApp, User } from "@/context/AppContext";
+import BrandLogo from "@/components/BrandLogo";
 import {
-  Sparkles,
   Check,
   SkipForward,
   ArrowRight,
@@ -204,13 +204,8 @@ export default function ScrollCraftShowcase() {
       {/* Floating Pill Navbar (Directly styled from Reference Image 1) */}
       <div className="sticky top-4 z-50 px-4">
         <header className="max-w-4xl mx-auto h-14 px-4 sm:px-5 rounded-full bg-white/95 backdrop-blur-md border border-blue-100 shadow-[0_10px_30px_-8px_rgba(29,123,246,0.16)] flex items-center justify-between gap-3">
-          <Link href="/welcome" className="flex items-center gap-2.5 shrink-0">
-            <span className="h-8 w-8 rounded-full bg-gradient-to-b from-[#388bff] to-[#1d7bf6] text-white flex items-center justify-center shadow-sm">
-              <Sparkles className="w-4 h-4" />
-            </span>
-            <span className="font-extrabold text-sm tracking-tight text-[#0f172a]">
-              Not Financial Advice
-            </span>
+          <Link href="/welcome" className="flex items-center shrink-0 transition-opacity hover:opacity-90">
+            <BrandLogo size="sm" forceLightText />
           </Link>
 
           <nav aria-label="Navigasi utama" className="hidden md:flex items-center gap-6 text-xs font-semibold text-[#475569]">
@@ -260,13 +255,13 @@ export default function ScrollCraftShowcase() {
         id="act-hero"
         data-sc-act="flow"
         data-sc-drift="#f5f9ff"
-        className="relative overflow-hidden pt-10 sm:pt-14 pb-20"
+        className="relative overflow-hidden -mt-14 pt-24 sm:pt-28 pb-20"
       >
-        {/* Atmospheric Sky-Blue Halo Arcs + Subtle Grid Plane */}
+        {/* Atmospheric Sky-Blue Halo Arcs + Subtle Grid Plane (oversized so the parallax shift never exposes a bare edge) */}
         <div
           data-sc-parallax="-0.08"
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0"
+          className="pointer-events-none absolute inset-x-0 -top-24 -bottom-24"
           style={{
             backgroundImage:
               "radial-gradient(ellipse 75% 55% at 50% 0%, rgba(147,197,253,0.45), transparent 70%), radial-gradient(circle at 50% 85%, rgba(96,165,250,0.32), transparent 58%), linear-gradient(to right, rgba(29,123,246,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(29,123,246,0.04) 1px, transparent 1px)",

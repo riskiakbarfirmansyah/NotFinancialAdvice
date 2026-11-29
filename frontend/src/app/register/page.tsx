@@ -5,7 +5,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { apiFetch } from "@/lib/api";
 import { useApp, User } from "@/context/AppContext";
-import { Sparkles, ArrowRight } from "lucide-react";
+import BrandLogo from "@/components/BrandLogo";
+import { ArrowRight } from "lucide-react";
 
 export default function RegisterPage() {
   const router = useRouter();
@@ -46,18 +47,8 @@ export default function RegisterPage() {
   return (
     <div className="min-h-screen flex items-center justify-center p-6">
       <div className="nfa-card w-full max-w-lg p-7 sm:p-9 space-y-6">
-        <Link href="/welcome" className="flex items-center gap-2.5 w-fit">
-          <div className="h-9 w-9 rounded-full bg-gradient-to-b from-[#388bff] to-[#1d7bf6] flex items-center justify-center text-white shadow-sm">
-            <Sparkles className="w-4 h-4" />
-          </div>
-          <div>
-            <span className="font-extrabold text-base text-slate-900 dark:text-white block leading-none">
-              Not Financial Advice
-            </span>
-            <span className="text-xs font-semibold text-[#1d7bf6] dark:text-blue-400">
-              Registrasi Akun Baru
-            </span>
-          </div>
+        <Link href="/welcome" className="inline-flex items-center w-fit transition-opacity hover:opacity-90">
+          <BrandLogo size="lg" />
         </Link>
 
         <div>
